@@ -2,7 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom";
 import "./index.css";
 import Navbar from "./navbar";
-function test() {
+function App() {
   return <Navbar />;
 }
-ReactDOM.render(test(), document.getElementById("root"));
+ReactDOM.render(App(), document.getElementById("root"));
