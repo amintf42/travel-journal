@@ -18,3 +18,15 @@ code {
   align-items: center;
   background-color: #f55a5a;
 }
+.card--location {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.main-card {
+  border-bottom: 1px solid gray;
+  margin-top: 1.5rem;
+}
+.page {
+  padding: 1rem 2rem;
+}
