@@ -2,6 +2,7 @@ import React from "react";
 import Card from "./card";
 import data from "./data";
 import Navbar from "./navbar";
+import Learn from "./Learn";
 
 export default function App() {
   const Cards = data.map((item) => {
@@ -9,8 +10,9 @@ export default function App() {
   });
   return (
     <div>
-      <Navbar />
-      <section className="page">{Cards}</section>
+      <Learn />
+      {/* <Navbar /> */}
+      {/* <section className="page">{Cards}</section> */}
     </div>
   );
 }
